@@ -1,0 +1,8 @@
+build-*/
+*.pro.user*
+*.exe
+*.o
+*.obj
+moc_*
+ui_*
+.vscode/

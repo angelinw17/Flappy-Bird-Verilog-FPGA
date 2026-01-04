@@ -1,0 +1,149 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'divfreq:F0|clk_div'
+Slack : -7.865
+TNS   : -1173.712
+
+Type  : Slow 1200mV 85C Model Setup 'CLK'
+Slack : -4.580
+TNS   : -279.326
+
+Type  : Slow 1200mV 85C Model Setup 'divfreq3:F3|CLK_div3'
+Slack : -4.293
+TNS   : -30.810
+
+Type  : Slow 1200mV 85C Model Setup 'divfreq2:F2|clk_div2'
+Slack : -2.453
+TNS   : -47.141
+
+Type  : Slow 1200mV 85C Model Hold 'CLK'
+Slack : 0.004
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'divfreq2:F2|clk_div2'
+Slack : 0.299
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'divfreq:F0|clk_div'
+Slack : 0.434
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'divfreq3:F3|CLK_div3'
+Slack : 0.453
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'CLK'
+Slack : -3.000
+TNS   : -118.986
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'divfreq:F0|clk_div'
+Slack : -1.487
+TNS   : -270.634
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'divfreq2:F2|clk_div2'
+Slack : -1.487
+TNS   : -46.097
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'divfreq3:F3|CLK_div3'
+Slack : -1.487
+TNS   : -11.896
+
+Type  : Slow 1200mV 0C Model Setup 'divfreq:F0|clk_div'
+Slack : -7.258
+TNS   : -1083.819
+
+Type  : Slow 1200mV 0C Model Setup 'CLK'
+Slack : -4.303
+TNS   : -260.918
+
+Type  : Slow 1200mV 0C Model Setup 'divfreq3:F3|CLK_div3'
+Slack : -3.964
+TNS   : -28.393
+
+Type  : Slow 1200mV 0C Model Setup 'divfreq2:F2|clk_div2'
+Slack : -2.276
+TNS   : -43.318
+
+Type  : Slow 1200mV 0C Model Hold 'CLK'
+Slack : -0.002
+TNS   : -0.002
+
+Type  : Slow 1200mV 0C Model Hold 'divfreq2:F2|clk_div2'
+Slack : 0.252
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'divfreq:F0|clk_div'
+Slack : 0.383
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'divfreq3:F3|CLK_div3'
+Slack : 0.402
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'CLK'
+Slack : -3.000
+TNS   : -118.986
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'divfreq:F0|clk_div'
+Slack : -1.487
+TNS   : -270.634
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'divfreq2:F2|clk_div2'
+Slack : -1.487
+TNS   : -46.097
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'divfreq3:F3|CLK_div3'
+Slack : -1.487
+TNS   : -11.896
+
+Type  : Fast 1200mV 0C Model Setup 'divfreq:F0|clk_div'
+Slack : -2.861
+TNS   : -403.737
+
+Type  : Fast 1200mV 0C Model Setup 'CLK'
+Slack : -1.332
+TNS   : -72.435
+
+Type  : Fast 1200mV 0C Model Setup 'divfreq3:F3|CLK_div3'
+Slack : -1.279
+TNS   : -8.801
+
+Type  : Fast 1200mV 0C Model Setup 'divfreq2:F2|clk_div2'
+Slack : -0.509
+TNS   : -5.964
+
+Type  : Fast 1200mV 0C Model Hold 'CLK'
+Slack : -0.164
+TNS   : -0.353
+
+Type  : Fast 1200mV 0C Model Hold 'divfreq2:F2|clk_div2'
+Slack : 0.088
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'divfreq:F0|clk_div'
+Slack : 0.179
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'divfreq3:F3|CLK_div3'
+Slack : 0.187
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'CLK'
+Slack : -3.000
+TNS   : -86.459
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'divfreq:F0|clk_div'
+Slack : -1.000
+TNS   : -182.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'divfreq2:F2|clk_div2'
+Slack : -1.000
+TNS   : -31.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'divfreq3:F3|CLK_div3'
+Slack : -1.000
+TNS   : -8.000
+
+------------------------------------------------------------

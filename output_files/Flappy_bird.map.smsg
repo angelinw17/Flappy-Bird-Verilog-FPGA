@@ -1,0 +1,1 @@
+Warning (10268): Verilog HDL information at Flappy_bird.v(220): always construct contains both blocking and non-blocking assignments
